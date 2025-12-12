@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+
+# Ignore local debug html
+debug_page1.html
+
+# Ignore CSV data files
+*.csv
